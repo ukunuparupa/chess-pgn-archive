@@ -1,0 +1,17 @@
+{
+  "name": "chess-pgn-archive",
+  "version": "1.0.0",
+  "description": "Google Apps Script (TypeScript) to archive Chess.com PGN games as Markdown files into Google Drive.",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node build.mjs",
+    "push": "npm run build && clasp push",
+    "push:force": "npm run build && clasp push --force"
+  },
+  "devDependencies": {
+    "@types/google-apps-script": "^1.0.99",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}

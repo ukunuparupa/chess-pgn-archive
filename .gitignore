@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output (generated from src/)
+dist/
+
+# clasp project binding (contains personal scriptId)
+.clasp.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+*.swp
